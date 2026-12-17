@@ -1588,6 +1588,9 @@
 { name: "Charon",   url: "https://i.imgur.com/Mt3eHlu.png" }
         ];
 
+        // Les entrées utilisent "url", le reste du code lit "img" : on fait le lien ici
+        LOCAL_MONSTER_DATABASE.forEach(m => { m.img = m.url; });
+
         let battlesData = Array.from({ length: 10 }, (_, i) => ({
             id: i + 1,
             result: 'win',
